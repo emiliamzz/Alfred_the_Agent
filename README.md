@@ -1,3 +1,5 @@
+This repository is copied over from Hugging Face. Feel free to play around with the agent here: https://huggingface.co/spaces/emiliamzz/Alfred_the_Agent
+
 ---
 title: Alfred the Agent
 emoji: ⚡
